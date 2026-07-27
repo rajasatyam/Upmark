@@ -38,7 +38,9 @@ Verification checkpoint: 2026-11-03. Source audit and exact reference revision a
 
 ## Repository delivery
 
-Target: [Pranay623/UpMark](https://github.com/Pranay623/UpMark), branch `main`. The delivery is organized into 50 nonempty, logical commits using only the configured `Pranay623` author/committer identity, without co-author trailers or imported Flutter history. The source reference, sample personal data, credentials, build outputs and local verification artifacts are excluded. Final commit count, authorship and remote HEAD must be verified after push.
+Target: [Pranay623/UpMark](https://github.com/Pranay623/UpMark), branch `main`. The initial implementation was delivered in 50 nonempty, logical commits using only the configured `Pranay623` author/committer identity, without co-author trailers or imported Flutter history. Commit count, authorship and remote HEAD were verified after push; all GitHub Actions quality steps passed. Subsequent documentation updates retain the same identity. The source reference, sample personal data, credentials, build outputs and raw local verification artifacts are excluded.
+
+The README showcase adds a reviewed, cropped React Native dashboard capture, three separately labeled published-app screenshots, and the official Google Play badge/link. Screenshot provenance is recorded in `docs/screenshots/README.md`. No application code changed for this documentation update.
 
 ## Outstanding release requirements
 
